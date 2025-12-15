@@ -1,0 +1,2 @@
+PlacePicker - A React travel planning app for creating your personal collection of places to visit. Features geolocation-based distance sorting and localStorage persistence. Built with React hooks (useEffect, useState, useCallback).
+
